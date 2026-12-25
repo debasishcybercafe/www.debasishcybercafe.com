@@ -21,16 +21,21 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-        with:
-          ref: main
+      - name: Prepare website
+        run: |
+          mkdir -p public
+          curl --fail --location \
+            "https://raw.githubusercontent.com/debasishcybercafe/www.debasishcybercafe.com/main/index.html" \
+            --output public/index.html
+          curl --fail --location \
+            "https://raw.githubusercontent.com/debasishcybercafe/www.debasishcybercafe.com/main/CNAME" \
+            --output public/CNAME
       - name: Setup Pages
         uses: actions/configure-pages@v5
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: "."
+          path: "public"
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
