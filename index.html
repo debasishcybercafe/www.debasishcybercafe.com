@@ -250,4 +250,401 @@ footer{border-top:1px solid var(--line);background:#060815;padding:36px 0 24px}
 <section class="container">
  <div class="stats reveal">
   <div class="stat"><span class="stat-icon">⌘</span><div><strong>Computer & IT</strong><small>PC and laptop enquiries</small></div></div>
-  <div class="stat"><span class="stat-icon">▤</span><div><strong>Document Desk</strong><small>Print, 
+  <div class="stat"><span class="stat-icon">▤</span><div><strong>Document Desk</strong><small>Print, scan and PDF work</small></div></div>
+  <div class="stat"><span class="stat-icon">◎</span><div><strong>Digital Assistance</strong><small>Online service enquiries</small></div></div>
+ </div>
+ <div class="quick-panel reveal">
+  <div><h3>Quick access</h3><p>Start with the service you need.</p></div>
+  <a class="quick-link" data-whatsapp href="#"><span class="q-icon">◉</span><span><b>WhatsApp Chat</b><small>Ask a question or send a file</small></span></a>
+  <a class="quick-link" href="#payment"><span class="q-icon">₹</span><span><b>UPI Payment</b><small>Pay using your UPI app</small></span></a>
+ </div>
+</section>
+
+<section class="section" id="services">
+ <div class="container">
+  <div class="section-head reveal">
+   <span class="eyebrow">What we can help with</span>
+   <h2>Services at <span class="gradient-text">one place.</span></h2>
+   <p>Explore the service categories below. Availability, required documents and charges are confirmed before work begins.</p>
+  </div>
+  <div class="service-tools reveal">
+   <div class="search-wrap"><input id="serviceSearch" type="search" placeholder="Search services..." aria-label="Search services"></div>
+   <select class="filter-select" id="serviceFilter" aria-label="Filter services">
+    <option value="all">All categories</option>
+    <option value="computer">Computer & IT</option>
+    <option value="documents">Documents & Printing</option>
+    <option value="online">Online Services</option>
+    <option value="digital">Digital & Utility</option>
+   </select>
+  </div>
+  <div class="services-grid" id="servicesGrid">
+   <article class="service-card reveal" data-category="computer" data-search="desktop laptop computer pc troubleshooting hardware upgrade">
+    <div class="service-icon">🖥️</div><h3>Desktop & Laptop Support</h3><p>Basic troubleshooting, setup guidance and computer-related assistance.</p><button data-service="Desktop & Laptop Support">Enquire about service ↗</button>
+   </article>
+   <article class="service-card reveal" data-category="computer" data-search="windows operating system installation setup driver">
+    <div class="service-icon">⚙️</div><h3>Windows & Software Setup</h3><p>Operating-system, driver and software installation enquiries.</p><button data-service="Windows & Software Setup">Enquire about service ↗</button>
+   </article>
+   <article class="service-card reveal" data-category="computer" data-search="computer accessories keyboard mouse cable storage">
+    <div class="service-icon">⌨️</div><h3>Computer Accessories</h3><p>Enquire about keyboards, mice, cables, storage and other accessories.</p><button data-service="Computer Accessories">Enquire about service ↗</button>
+   </article>
+   <article class="service-card reveal" data-category="documents" data-search="printout black white colour printing">
+    <div class="service-icon">🖨️</div><h3>Document Printing</h3><p>Ask about black-and-white or colour printouts and page requirements.</p><button data-service="Document Printing">Enquire about service ↗</button>
+   </article>
+   <article class="service-card reveal" data-category="documents" data-search="scan scanning documents pdf">
+    <div class="service-icon">📄</div><h3>Scanning & PDF</h3><p>Document scanning, PDF creation and basic file-conversion enquiries.</p><button data-service="Scanning & PDF">Enquire about service ↗</button>
+   </article>
+   <article class="service-card reveal" data-category="documents" data-search="photo resize passport photo document">
+    <div class="service-icon">📸</div><h3>Photo & Document Formatting</h3><p>Ask about passport-size photos, image resizing and document formatting.</p><button data-service="Photo & Document Formatting">Enquire about service ↗</button>
+   </article>
+   <article class="service-card reveal" data-category="online" data-search="online form application registration">
+    <div class="service-icon">📝</div><h3>Online Forms & Applications</h3><p>Assistance with online application forms and registrations.</p><button data-service="Online Forms & Applications">Enquire about service ↗</button>
+   </article>
+   <article class="service-card reveal" data-category="online" data-search="exam admission recruitment results education">
+    <div class="service-icon">🎓</div><h3>Education & Exam Services</h3><p>Enquiries for admission, examination, recruitment and result-related work.</p><button data-service="Education & Exam Services">Enquire about service ↗</button>
+   </article>
+   <article class="service-card reveal" data-category="online" data-search="pan card voter aadhaar certificate government service">
+    <div class="service-icon">🪪</div><h3>Citizen & ID Services</h3><p>Ask about eligible ID, certificate and citizen-service assistance.</p><button data-service="Citizen & ID Services">Enquire about service ↗</button>
+   </article>
+   <article class="service-card reveal" data-category="digital" data-search="mobile recharge dth recharge">
+    <div class="service-icon">📱</div><h3>Mobile & DTH Recharge</h3><p>Enquire about supported operator recharge services.</p><button data-service="Mobile & DTH Recharge">Enquire about service ↗</button>
+   </article>
+   <article class="service-card reveal" data-category="digital" data-search="upi payment digital payment">
+    <div class="service-icon">💳</div><h3>UPI & Digital Payments</h3><p>Make a UPI payment using the payment details shown on this page.</p><button data-service="UPI & Digital Payments">Enquire about service ↗</button>
+   </article>
+   <article class="service-card reveal" data-category="digital" data-search="aeps digipay banking cash withdrawal">
+    <div class="service-icon">🏦</div><h3>AEPS / DigiPay Enquiries</h3><p>Ask whether authorised banking services are currently available.</p><button data-service="AEPS / DigiPay Enquiries">Enquire about service ↗</button>
+   </article>
+  </div>
+  <p class="notice reveal">Service note: The cards are enquiry categories, not a guarantee that every service is currently active. Some services depend on equipment, operator availability, government portals, authorisation and customer eligibility. Confirm availability and charges on WhatsApp first. Never share your UPI PIN, OTP or banking password with anyone.</p>
+ </div>
+</section>
+
+<section class="section" id="about">
+ <div class="container">
+  <div class="section-head reveal">
+   <span class="eyebrow">A little about us</span>
+   <h2>Simple help for your <span class="gradient-text">digital day.</span></h2>
+   <p>A convenient contact point for everyday computer, document and online-service enquiries.</p>
+  </div>
+  <div class="split">
+   <div class="info-card reveal">
+    <span class="eyebrow">Our approach</span>
+    <h3>Useful service. Clear communication.</h3>
+    <p>Tell us what you need, share the relevant details and confirm the cost before the work starts. We aim to make common digital tasks easier to understand and access.</p>
+    <ul class="check-list"><li>Ask about service availability first</li><li>Confirm documents and charges before processing</li><li>Receive updates through WhatsApp</li><li>Keep your personal passwords and OTPs private</li></ul>
+   </div>
+   <div class="info-card reveal">
+    <span class="eyebrow">Customer convenience</span>
+    <h3>Send an enquiry from your phone.</h3>
+    <p>Use the WhatsApp button to ask about printing, scanning, computer work, applications or other services. For documents, use WhatsApp's attachment button after the chat opens, or use the file-share option below when your phone supports it.</p>
+    <div class="hero-buttons"><a class="btn btn-green" data-whatsapp href="#">Open WhatsApp ↗</a><a class="btn" href="#contact">Send an enquiry</a></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="section" id="documents">
+ <div class="container">
+  <div class="section-head reveal">
+   <span class="eyebrow">Document sharing</span>
+   <h2>Send files with <span class="gradient-text">less hassle.</span></h2>
+   <p>Choose files on your device and use your phone's share sheet when supported.</p>
+  </div>
+  <div class="info-card reveal" style="max-width:760px;margin:auto">
+   <h3>📎 Select documents or photos</h3>
+   <p>Choose files, then tap Share selected files. On supported devices, your phone may let you choose WhatsApp. Otherwise, WhatsApp opens and you can attach the files manually.</p>
+   <input class="input" style="margin:18px 0" type="file" id="filePicker" multiple accept="image/*,.pdf,.doc,.docx,.xls,.xlsx,.ppt,.pptx,.txt">
+   <div class="hero-buttons" style="margin-top:0"><button class="btn btn-primary" id="shareFiles">Share selected files ↗</button><a class="btn" data-whatsapp href="#">Open WhatsApp</a></div>
+   <p class="form-note" id="fileStatus" aria-live="polite">No files selected. File sharing depends on your browser and device.</p>
+  </div>
+ </div>
+</section>
+
+<section class="section" id="payment">
+ <div class="container">
+  <div class="payment-card reveal">
+   <div>
+    <span class="eyebrow">Secure payment option</span>
+    <h3>Pay using <span class="gradient-text">UPI.</span></h3>
+    <p>Use the button below to open a UPI app with the payment ID filled in. Check the recipient name and amount in your UPI app before approving payment.</p>
+    <div class="upi-id"><code id="upiText">8638428402@pthdfc</code><button class="btn btn-small" id="copyUpi">Copy UPI ID</button></div>
+    <div class="hero-buttons" style="margin-top:0"><a class="btn btn-primary" id="payButton" href="#">Open UPI app ↗</a><button class="btn" id="showPayDetails">Payment details</button></div>
+    <p class="form-note">Payment recipient name may display as Bastab Das. Verify it matches the intended recipient before paying.</p>
+   </div>
+   <div class="qr-placeholder"><span>▦</span><div>UPI QR<br><small>Use Open UPI app</small></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="section" id="contact">
+ <div class="container">
+  <div class="section-head reveal">
+   <span class="eyebrow">Get in touch</span>
+   <h2>Let's get your work <span class="gradient-text">started.</span></h2>
+   <p>Send a message and explain what you need. We will respond through WhatsApp.</p>
+  </div>
+  <div class="contact-grid">
+   <div class="contact-details reveal">
+    <h3>Contact information</h3>
+    <div class="detail-row"><span class="di">☏</span><div><b>Phone / WhatsApp</b><small>+91 84718 71799</small></div></div>
+    <div class="detail-row"><span class="di">✉</span><div><b>Quick message</b><small>Open WhatsApp to contact the shop.</small></div></div>
+    <div class="detail-row"><span class="di">⌖</span><div><b>Shop location</b><small>Ask us on WhatsApp for directions and current location.</small></div></div>
+    <div class="detail-row"><span class="di">◷</span><div><b>Business hours</b><small>Message us to confirm today's opening hours.</small></div></div>
+   </div>
+   <div class="form-card reveal">
+    <h3>Send a service enquiry</h3>
+    <form id="enquiryForm">
+     <div class="form-grid">
+      <input class="input" id="customerName" placeholder="Your name" maxlength="60" required>
+      <input class="input" id="customerPhone" placeholder="Your phone (optional)" inputmode="tel" maxlength="20">
+     </div>
+     <select class="select" id="customerService" style="width:100%;margin-top:10px">
+      <option value="">Choose a service</option>
+      <option>Computer / Laptop</option><option>Windows / Software</option><option>Printing / Scanning</option>
+      <option>Photo / PDF</option><option>Online Form / Application</option><option>Education / Exam</option>
+      <option>Recharge</option><option>AEPS / DigiPay enquiry</option><option>Other</option>
+     </select>
+     <textarea class="textarea" id="customerMessage" placeholder="Tell us what you need..." maxlength="1000" required></textarea>
+     <button class="btn btn-primary" type="submit">Send enquiry on WhatsApp ↗</button>
+     <p class="form-note">This form opens WhatsApp with your message. It does not store or submit your information to a website server.</p>
+    </form>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="section" id="faq">
+ <div class="container">
+  <div class="section-head reveal"><span class="eyebrow">Helpful information</span><h2>Frequently asked <span class="gradient-text">questions.</span></h2></div>
+  <div class="faq-list">
+   <div class="faq-item reveal"><button class="faq-q">How do I send documents? <span>＋</span></button><div class="faq-a">Tap WhatsApp Chat and attach your documents using the paperclip or plus button. You can also try the file-share section on this page if your device supports it.</div></div>
+   <div class="faq-item reveal"><button class="faq-q">How can I make a UPI payment? <span>＋</span></button><div class="faq-a">Tap Open UPI app. Check the payee name and amount shown in your payment app. Only enter your UPI PIN inside your trusted UPI app after verifying the details.</div></div>
+   <div class="faq-item reveal"><button class="faq-q">Are all listed services available every day? <span>＋</span></button><div class="faq-a">Not necessarily. Availability can depend on equipment, internet, operator or portal status, authorisation and eligibility. Message the shop to confirm before visiting.</div></div>
+   <div class="faq-item reveal"><button class="faq-q">Where can I check service charges? <span>＋</span></button><div class="faq-a">Send an enquiry on WhatsApp with the service name and requirements. Confirm the total charge before work begins.</div></div>
+   <div class="faq-item reveal"><button class="faq-q">Does this website store my documents? <span>＋</span></button><div class="faq-a">No. This static website does not upload or store selected files. When you use WhatsApp sharing, your files are handled by your device and the app you choose.</div></div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="container">
+  <div class="footer-main">
+   <div>
+    <a class="brand" href="#home"><span class="brand-mark">D</span><span><span class="brand-name">DEBASISH</span><span class="brand-sub">CYBER CAFE</span></span></a>
+    <p class="footer-copy">Computer assistance, document services and digital support. Your satisfaction is our priority.</p>
+   </div>
+   <div class="footer-links"><a href="#home">Home</a><a href="#services">Services</a><a href="#payment">Payment</a><a href="#contact">Contact</a><a data-whatsapp href="#">WhatsApp</a></div>
+  </div>
+  <div class="footer-bottom">
+    <span>© <span id="year"></span> Debasish Cyber Cafe. All rights reserved.</span>
+    <span>Designed for a simpler digital experience.</span>
+   </div>
+   <div class="developer-credit">
+    <span>Website designed &amp; developed by <strong>Bastab Das</strong></span>
+    <span><a href="mailto:cipherxbastabdas@gmail.com">cipherxbastabdas@gmail.com</a></span>
+    <span><a href="tel:+918638428402">+91 8638428402</a></span>
+   </div>
+ </div>
+</footer>
+
+<div class="float-actions">
+ <a class="float-btn float-wa" data-whatsapp href="#" aria-label="Chat on WhatsApp">◉</a>
+ <button class="float-btn float-top" id="backTop" aria-label="Back to top">↑</button>
+</div>
+<div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+ <div class="modal">
+  <button class="modal-close" id="modalClose" aria-label="Close dialog">✕</button>
+  <h3 id="modalTitle">Service enquiry</h3>
+  <p id="modalText">Contact us on WhatsApp to confirm availability and charges.</p>
+  <div class="modal-actions"><a class="btn btn-green" id="modalWhatsApp" href="#" target="_blank" rel="noopener">Continue on WhatsApp ↗</a><button class="btn" id="modalDismiss">Close</button></div>
+ </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(() => {
+ 'use strict';
+
+ // Business details taken from the details supplied for this site.
+ const WHATSAPP_NUMBER = '918471871799';
+ const UPI_ID = '8638428402@pthdfc';
+ const PAYEE_NAME = 'Bastab Das';
+
+ const $ = (selector, root=document) => root.querySelector(selector);
+ const $$ = (selector, root=document) => [...root.querySelectorAll(selector)];
+ const waUrl = (message='Hello Debasish Cyber Cafe, I need some information about your services.') =>
+   `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+
+ // Set every WhatsApp link consistently.
+ $$('[data-whatsapp]').forEach(link => {
+   link.href = waUrl();
+   link.target = '_blank';
+   link.rel = 'noopener';
+ });
+
+ // Loader safely disappears even when animations are disabled.
+ window.addEventListener('load', () => {
+   const loader = $('#loader');
+   if (loader) {
+     loader.style.opacity = '0';
+     setTimeout(() => loader.remove(), 650);
+   }
+ });
+ setTimeout(() => { const loader=$('#loader'); if(loader) loader.remove(); }, 3500);
+
+ // Mobile navigation.
+ const menuBtn = $('#menuBtn');
+ const navLinks = $('#navLinks');
+ menuBtn.addEventListener('click', () => {
+   const opened = navLinks.classList.toggle('open');
+   menuBtn.setAttribute('aria-expanded', String(opened));
+   menuBtn.textContent = opened ? '✕' : '☰';
+ });
+ $$('#navLinks a').forEach(a => a.addEventListener('click', () => {
+   navLinks.classList.remove('open');
+   menuBtn.setAttribute('aria-expanded','false');
+   menuBtn.textContent = '☰';
+ }));
+
+ // Service search + category filter.
+ const search = $('#serviceSearch');
+ const filter = $('#serviceFilter');
+ const cards = $$('.service-card');
+ function filterServices() {
+   const q = search.value.trim().toLowerCase();
+   const category = filter.value;
+   let visible = 0;
+   cards.forEach(card => {
+     const matchesText = (card.dataset.search + ' ' + card.innerText).toLowerCase().includes(q);
+     const matchesCategory = category === 'all' || card.dataset.category === category;
+     const show = matchesText && matchesCategory;
+     card.hidden = !show;
+     if(show) visible++;
+   });
+   let empty = $('#noResults');
+   if(!visible) {
+     if(!empty) {
+       empty=document.createElement('div');
+       empty.id='noResults';
+       empty.className='no-results';
+       empty.textContent='No matching service found. Send us a WhatsApp enquiry.';
+       $('#servicesGrid').appendChild(empty);
+     }
+   } else if(empty) empty.remove();
+ }
+ search.addEventListener('input',filterServices);
+ filter.addEventListener('change',filterServices);
+
+ // Service cards open a relevant WhatsApp enquiry.
+ const modal = $('#modalBackdrop');
+ function openService(name) {
+   $('#modalTitle').textContent = name;
+   $('#modalText').textContent = `You selected ${name}. Send us a message to confirm current availability, required documents and charges.`;
+   $('#modalWhatsApp').href = waUrl(`Hello Debasish Cyber Cafe, I want to enquire about: ${name}. Please share availability, requirements and charges.`);
+   modal.classList.add('show');
+   $('#modalClose').focus();
+ }
+ $$('[data-service]').forEach(button => button.addEventListener('click', () => openService(button.dataset.service)));
+ function closeModal(){modal.classList.remove('show')}
+ $('#modalClose').addEventListener('click',closeModal);
+ $('#modalDismiss').addEventListener('click',closeModal);
+ modal.addEventListener('click',e=>{if(e.target===modal)closeModal()});
+ document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
+
+ // UPI deep link. Amount is not pre-filled; customer enters it in their UPI app.
+ const upiLink = `upi://pay?pa=${encodeURIComponent(UPI_ID)}&pn=${encodeURIComponent(PAYEE_NAME)}&cu=INR`;
+ $('#payButton').href = upiLink;
+ $('#showPayDetails').addEventListener('click', () => {
+   $('#modalTitle').textContent = 'UPI payment details';
+   $('#modalText').textContent = `UPI ID: ${UPI_ID}. Recipient name may appear as ${PAYEE_NAME}. Verify the recipient and amount in your UPI app before authorising payment.`;
+   $('#modalWhatsApp').style.display='none';
+   modal.classList.add('show');
+   $('#modalClose').focus();
+ });
+ // Restore WhatsApp action when normal service modal opens.
+ const originalOpenService = openService;
+ $$('[data-service]').forEach(button => button.addEventListener('click', () => {
+   $('#modalWhatsApp').style.display='inline-flex';
+ }));
+
+ $('#copyUpi').addEventListener('click', async () => {
+   try {
+     await navigator.clipboard.writeText(UPI_ID);
+     showToast('UPI ID copied.');
+   } catch {
+     const temp=document.createElement('textarea');
+     temp.value=UPI_ID;document.body.appendChild(temp);temp.select();
+     try{document.execCommand('copy');showToast('UPI ID copied.')}
+     catch{showToast('Copy is not supported on this browser.')}
+     temp.remove();
+   }
+ });
+
+ // WhatsApp enquiry form: no server, no database, no hidden upload.
+ $('#enquiryForm').addEventListener('submit', event => {
+   event.preventDefault();
+   const name=$('#customerName').value.trim();
+   const phone=$('#customerPhone').value.trim();
+   const service=$('#customerService').value || 'Not specified';
+   const message=$('#customerMessage').value.trim();
+   if(!name || !message){showToast('Please enter your name and enquiry.');return}
+   const text = `Hello Debasish Cyber Cafe,\nName: ${name}\nPhone: ${phone || 'Not provided'}\nService: ${service}\nEnquiry: ${message}`;
+   window.open(waUrl(text),'_blank','noopener');
+ });
+
+ // File share works only on browsers/devices supporting file sharing.
+ const picker=$('#filePicker');
+ const status=$('#fileStatus');
+ picker.addEventListener('change',()=>{
+   const files=[...picker.files];
+   status.textContent=files.length ? `${files.length} file(s) selected: ${files.map(f=>f.name).join(', ')}` : 'No files selected.';
+ });
+ $('#shareFiles').addEventListener('click', async () => {
+   const files=[...picker.files];
+   if(!files.length){showToast('Choose one or more files first.');return}
+   const shareData={files,title:'Documents for Debasish Cyber Cafe',text:'Please find my selected documents.'};
+   try {
+     if(navigator.canShare && navigator.canShare({files})) {
+       await navigator.share(shareData);
+     } else {
+       window.open(waUrl('Hello Debasish Cyber Cafe, I want to send documents. WhatsApp opened; I will attach the selected files manually.'),'_blank','noopener');
+       showToast('WhatsApp opened. Attach your files in the chat.');
+     }
+   } catch(err) {
+     if(err.name!=='AbortError') {
+       window.open(waUrl('Hello Debasish Cyber Cafe, I want to send documents. I will attach my files here.'),'_blank','noopener');
+     }
+   }
+ });
+
+ // FAQ accordion.
+ $$('.faq-q').forEach(button => button.addEventListener('click', () => {
+   const item=button.closest('.faq-item');
+   item.classList.toggle('open');
+ }));
+
+ // Scroll reveal with graceful fallback.
+ const revealEls=$$('.reveal');
+ if('IntersectionObserver' in window) {
+   const observer=new IntersectionObserver(entries=>{
+     entries.forEach(entry=>{
+       if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}
+     });
+   },{threshold:.12});
+   revealEls.forEach(el=>observer.observe(el));
+ } else revealEls.forEach(el=>el.classList.add('visible'));
+
+ // Back-to-top and toast.
+ $('#backTop').addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+ let toastTimer;
+ function showToast(message){
+   const toast=$('#toast');toast.textContent=message;toast.classList.add('show');
+   clearTimeout(toastTimer);toastTimer=setTimeout(()=>toast.classList.remove('show'),2600);
+ }
+ $('#year').textContent=new Date().getFullYear();
+
+})();
+</script>
+</body>
+</html>
